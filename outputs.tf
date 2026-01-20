@@ -41,3 +41,13 @@ output "nat_eip_public_ip" {
   description = "The public IP of the NAT Gateway EIP"
   value       = module.aws_vpc.nat_eip_public_ip
 }
+
+output "iam_group_arn" {
+  description = "ARN of the IAM developers group"
+  value       = module.iam.group_arn
+}
+
+output "iam_usernames" {
+  description = "IAM usernames created and added to the group"
+  value       = module.iam.usernames
+}

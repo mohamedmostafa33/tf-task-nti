@@ -27,3 +27,13 @@ variable "private_subnet_2_cidr" {
   description = "The CIDR block for the second private subnet"
   type        = string
 }
+
+variable "iam_group_name" {
+  description = "IAM group name for developers"
+  type        = string
+}
+
+variable "iam_users" {
+  description = "List of IAM usernames to create and add to the group"
+  type        = list(string)
+}
